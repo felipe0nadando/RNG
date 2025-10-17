@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ordena los números</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>Ordena los números</h1>
+
+  <!--dificultad -->
+  <div class="dificultades">
+    <button data-count="3">Infantil</button>
+    <button data-count="5">Facil</button>
+    <button data-count="12">Medio</button>
+    <button data-count="20">Dificil</button>
+    <button data-count="25">Imposible</button>
+    <button data-count="30">Horrible</button>
+  </div>
+
+  <!-- Contadores -->
+  <div class="status">
+    Restantes: <span id="remaining">8</span> | 
+    Intentos: <span id="attempts">0</span> | 
+    Tiempo: <span id="timer">0.0s</span>
+  </div>
+
+  <!-- Números y lista ordenada -->
+  <div id="cards" class="cards"></div>
+  <div class="sorted"></div>
+
+  <!-- Botón nuevo juego -->
+  <button id="newBtn">Nuevo Juego</button>
+  <div id="message"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
